@@ -1,8 +1,8 @@
 #ifndef STD_TYPES_H_
 #define STD_TYPES_H_
-#include <stdint.h>
-/* Boolean Data Type */
 
+/* Boolean Data Type */
+typedef unsigned char boolean;
 
 /* Boolean Values */
 #ifndef FALSE

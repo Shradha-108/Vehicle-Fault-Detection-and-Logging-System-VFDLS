@@ -4,7 +4,6 @@
 #include <avr/io.h>
 #include <stdint.h>
 #include"std_types.h"
-
 typedef enum {DATA_5_BIT, DATA_6_BIT, DATA_7_BIT, DATA_8_BIT} UART_DataBits;
 typedef enum {NO_PARITY, EVEN_PARITY, ODD_PARITY} UART_Parity;
 typedef enum {ONE_STOP_BIT, TWO_STOP_BITS} UART_StopBits;

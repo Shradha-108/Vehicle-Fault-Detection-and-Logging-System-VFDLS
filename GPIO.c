@@ -326,3 +326,15 @@ uint8 GPIO_readPort(uint8 port_num)
 
 	return value;
 }
+void GPIO_togglePin(uint8 port_num, uint8 pin_num)
+{
+    if((pin_num >= NUM_OF_PINS_PER_PORT) || (port_num >= NUM_OF_PORTS)) return;
+
+    switch(port_num)
+    {
+        case PORTA_ID: PORTA ^= (1<<pin_num); break;
+        case PORTB_ID: PORTB ^= (1<<pin_num); break;
+        case PORTC_ID: PORTC ^= (1<<pin_num); break;
+        case PORTD_ID: PORTD ^= (1<<pin_num); break;
+    }
+}

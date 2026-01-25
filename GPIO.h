@@ -21,7 +21,7 @@
 
 #ifndef GPIO_H_
 #define GPIO_H_
-
+#include "std_types.h"
 #include <stdint.h>
 /****************************************************************************************************
  *                                                Definitions
@@ -110,5 +110,6 @@ void GPIO_writePort(uint8_t port_num, uint8_t value);
  * If the input port number is not correct, The function will return ZERO value.
  */
 uint8_t GPIO_readPort(uint8_t port_num);
+void GPIO_togglePin(uint8 port_num, uint8 pin_num);
 
 #endif /* GPIO_H_ */
